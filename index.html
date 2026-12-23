@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relasi dan Fungsi | Modul Matematika Diskrit Kelompok 6</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Navigasi utama">
+  <a href="#top">Beranda</a><a href="#materi">Materi</a><a href="#soal">Contoh Soal</a><a href="#kasus">Studi Kasus</a><a href="#lab">Lab Visual</a><a href="#video">Video</a><a href="#kuis">Kuis</a><a href="#sumber">AI dan Sumber</a>
+</nav>
+
+<main>
+<header class="glass hero" id="top">
+  <h1>Relasi dan Fungsi</h1>
+  <p>Modul belajar Matematika Diskrit (MTD106) untuk teman sekelas: penjelasan singkat, soal orisinal, studi kasus dunia RPL, dan alat visual yang bisa dicoba langsung.</p>
+  <div class="chips"><span class="chip">Kelompok 6</span><span class="chip">Kelas 1 TRPL A</span><span class="chip">MTD106</span></div>
+  <div class="grid team">
+    <div class="glass"><h3>Gatian Merdika</h3><p class="note">NIM 10626009<br>Koordinator dan penulis materi</p></div>
+    <div class="glass"><h3>Marsya Saskia Zaruska</h3><p class="note">NIM 10626015<br>Lead UI/UX web dan penulis soal</p></div>
+    <div class="glass"><h3>Muhammad Sidiq</h3><p class="note">NIM 10626020<br>Pengembang visual, studi kasus, dan kuis</p></div>
+  </div>
+  <p class="note">Cara pakai: baca <a href="#materi">Materi</a>, kerjakan <a href="#soal">Contoh Soal</a>, lihat <a href="#kasus">Studi Kasus</a>, coba <a href="#lab">Lab Visual</a>, tonton <a href="#video">Video</a>, lalu uji diri di <a href="#kuis">Kuis</a>.</p>
+</header>
+
+<!-- ================= MATERI ================= -->
+<section id="materi">
+  <h2>Penjelasan Materi</h2>
+  <p class="sub">Sepuluh subtopik, masing-masing dilengkapi diagram atau tabel.</p>
+  <div class="grid">
+
+    <article class="glass">
+      <h3>1. Pengertian dasar</h3>
+      <p>Himpunan adalah kumpulan objek dengan ciri tertentu, misalnya <code>A = {1, 2, 3, 4}</code>. <b>Relasi</b> menghubungkan anggota satu himpunan dengan anggota himpunan lain. <b>Fungsi</b> adalah relasi khusus yang aturannya lebih ketat.</p>
+      <table><tr><th>Relasi</th><th>Fungsi</th></tr>
+      <tr><td>Anggota domain boleh punya banyak pasangan</td><td>Tiap anggota domain tepat satu pasangan</td></tr>
+      <tr><td>Anggota domain boleh tanpa pasangan</td><td>Tidak ada anggota domain tanpa pasangan</td></tr>
+      <tr><td colspan="2" class="note">Setiap fungsi adalah relasi, tetapi tidak setiap relasi adalah fungsi.</td></tr></table>
+    </article>
+
+    <article class="glass">
+      <h3>2. Relasi</h3>
+      <p>Relasi dari himpunan A ke B adalah himpunan pasangan berurutan <code>(a, b)</code> dengan a anggota A dan b anggota B. Contoh: siapa memilih mata pelajaran apa.</p>
+      <div data-diag='{"A":["Andi","Budi","Citra"],"B":["Matematika","Informatika","Fisika"],"R":[["Andi","Informatika"],["Budi","Matematika"],["Budi","Informatika"],["Citra","Fisika"]]}'></div>
+      <p class="note">Budi punya dua pasangan, jadi ini relasi biasa, bukan fungsi.</p>
+    </article>
+
+    <article class="glass">
+      <h3>3. Cara menyatakan relasi</h3>
+      <p>Relasi "dua kali dari" dengan A = {1,2,3} dan B = {2,4,6} bisa ditulis dalam tiga bentuk.</p>
+      <table><tr><th>Bentuk</th><th>Penulisan</th></tr>
+      <tr><td>Diagram panah</td><td>1→2, 2→4, 3→6</td></tr>
+      <tr><td>Pasangan berurutan</td><td><code>R = {(1,2),(2,4),(3,6)}</code></td></tr>
+      <tr><td>Diagram Kartesius</td><td>titik pada bidang koordinat (gambar di bawah)</td></tr></table>
+      <p class="note">Di basis data, pasangan berurutan adalah dasar tabel relasional: kunci utama (primary key) menghubungkan tabel Pengguna dengan tabel Hak Akses lewat SQL JOIN.</p>
+      <div id="cart"></div>
+    </article>
+
+    <article class="glass">
+      <h3>4. Sifat-sifat relasi</h3>
+      <p>Untuk relasi R pada satu himpunan:</p>
+      <table><tr><th>Sifat</th><th>Syarat</th><th>Contoh</th></tr>
+      <tr><td>Refleksif</td><td>aRa untuk semua a</td><td>"sama dengan"</td></tr>
+      <tr><td>Simetris</td><td>aRb maka bRa</td><td>"berteman dengan"</td></tr>
+      <tr><td>Antisimetris</td><td>aRb dan bRa maka a = b</td><td>"kurang dari atau sama dengan"</td></tr>
+      <tr><td>Transitif</td><td>aRb dan bRc maka aRc</td><td>"lebih besar dari"</td></tr></table>
+      <p class="note">Coba sendiri di bagian Lab Visual.</p>
+    </article>
+
+    <article class="glass">
+      <h3>5. Relasi ekuivalensi</h3>
+      <p>Relasi yang <b>refleksif, simetris, dan transitif</b>. Gunanya mengelompokkan objek yang dianggap setara, misalnya komputer di jaringan yang sama atau klasterisasi data pengguna.</p>
+      <div class="flow"><span>Refleksif</span>+<span>Simetris</span>+<span>Transitif</span>=<span>Ekuivalensi</span></div>
+    </article>
+
+    <article class="glass">
+      <h3>6. Relasi orde parsial</h3>
+      <p>Relasi yang <b>refleksif, antisimetris, dan transitif</b>. Contoh paling dikenal adalah ≤ pada bilangan. Himpunan dengan relasi ini disebut poset. Di RPL, poset dipakai untuk penjadwalan tugas (task dependency).</p>
+      <table><tr><th>Sifat</th><th>Ekuivalensi</th><th>Orde parsial</th></tr>
+      <tr><td>Refleksif</td><td>Ya</td><td>Ya</td></tr>
+      <tr><td>Simetris</td><td>Ya</td><td>Tidak</td></tr>
+      <tr><td>Antisimetris</td><td>Tidak</td><td>Ya</td></tr>
+      <tr><td>Transitif</td><td>Ya</td><td>Ya</td></tr></table>
+      <p class="note">Satu relasi bisa memenuhi keduanya hanya pada kasus khusus, yaitu relasi "sama dengan".</p>
+    </article>
+
+    <article class="glass">
+      <h3>7. Fungsi</h3>
+      <p>Fungsi <code>f : A → B</code> memasangkan setiap anggota A dengan tepat satu anggota B, seperti mesin input-output. Contoh: <code>f(x) = 2x + 1</code>, maka <code>f(3) = 2(3) + 1 = 7</code>.</p>
+      <div class="flow"><span>input x = 3</span>→<span>f(x) = 2x + 1</span>→<span>output 7</span></div>
+    </article>
+
+    <article class="glass">
+      <h3>8. Domain, kodomain, dan range</h3>
+      <p>Untuk <code>f = {(1,2),(2,4),(3,6)}</code> dengan A = {1,2,3}, B = {2,4,6,8}:</p>
+      <table><tr><th>Istilah</th><th>Arti</th><th>Nilai</th></tr>
+      <tr><td>Domain</td><td>semua elemen pertama</td><td>{1,2,3}</td></tr>
+      <tr><td>Kodomain</td><td>himpunan tujuan</td><td>{2,4,6,8}</td></tr>
+      <tr><td>Range</td><td>elemen kodomain yang benar-benar terpasang</td><td>{2,4,6}</td></tr></table>
+      <div data-diag='{"A":["1","2","3"],"B":["2","4","6","8"],"R":[["1","2"],["2","4"],["3","6"]]}'></div>
+      <p class="note">Kotak putus-putus (8) ada di kodomain, tetapi bukan range.</p>
+    </article>
+
+    <article class="glass full">
+      <h3>9. Jenis-jenis fungsi</h3>
+      <div class="grid">
+        <div><b>Injektif (satu-satu)</b><p class="note">Tidak ada dua input yang menuju output yang sama. Contoh RPL: pemetaan NIK ke akun pengguna unik.</p>
+          <div data-diag='{"A":["1","2","3"],"B":["A","B","C","D"],"R":[["1","A"],["2","B"],["3","C"]]}'></div></div>
+        <div><b>Surjektif (onto)</b><p class="note">Setiap anggota kodomain punya minimal satu pasangan.</p>
+          <div data-diag='{"A":["1","2","3"],"B":["A","B"],"R":[["1","A"],["2","B"],["3","A"]]}'></div></div>
+        <div><b>Bijektif</b>
+          <div data-diag='{"A":["1","2","3"],"B":["A","B","C"],"R":[["1","A"],["2","B"],["3","C"]]}'></div></div>
+      </div>
+    </article>
+
+    <article class="glass full">
+      <h3>10. Fungsi komposisi</h3>
+      <p>Jika <code>f : A → B</code> dan <code>g : B → C</code>, maka <code>(g ∘ f)(x) = g(f(x))</code>. Fungsi f dikerjakan lebih dulu, hasilnya diberikan ke g.</p>
+      <div class="flow"><span>x</span>→<span>f(x) = 2x</span>→<span>2x</span>→<span>g(x) = x + 3</span>→<span>2x + 3</span></div>
+      <p>Jadi <code>(g ∘ f)(x) = g(2x) = 2x + 3</code>. Urutan penting: <code>(f ∘ g)(x) = 2(x + 3) = 2x + 6</code>, hasilnya berbeda.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= SOAL ================= -->
+<section id="soal">
+  <h2>Contoh Soal dan Pembahasan</h2>
+  <p class="sub">Tujuh soal orisinal berjenjang. Klik soal untuk membuka pembahasan.</p>
+
+  <details class="glass" open>
+    <summary><span class="lv dasar">Dasar</span>Soal 1: Relasi hak akses sistem web</summary>
+    <div>
+      <p>Pada aplikasi web TRPL Pangkalpinang, A = {Gatian, Marsya, Sidiq} adalah pengguna dan B = {Admin, Editor, Viewer} adalah peran akses. Relasi R berarti "memiliki hak akses ke". Gatian punya akses Admin dan Editor, Marsya punya Editor, Sidiq punya Viewer. (a) Nyatakan R sebagai himpunan pasangan berurutan. (b) Apakah R fungsi? Berikan alasan.</p>
+      <ol>
+        <li>Setiap kalimat "x punya akses ke y" menjadi pasangan (x, y): <code>R = {(Gatian,Admin),(Gatian,Editor),(Marsya,Editor),(Sidiq,Viewer)}</code>.</li>
+        <li>Diagram panahnya: <div data-diag='{"A":["Gatian","Marsya","Sidiq"],"B":["Admin","Editor","Viewer"],"R":[["Gatian","Admin"],["Gatian","Editor"],["Marsya","Editor"],["Sidiq","Viewer"]]}'></div></li>
+        <li>Fungsi mensyaratkan tiap anggota domain punya tepat satu pasangan. Gatian punya dua pasangan (Admin dan Editor), sehingga syarat itu dilanggar.</li>
+      </ol>
+      <div class="ans">Jawaban: R = {(Gatian,Admin),(Gatian,Editor),(Marsya,Editor),(Sidiq,Viewer)}. R bukan fungsi karena Gatian memiliki lebih dari satu pasangan.</div>
+    </div>
+  </details>
+
+  <details class="glass">
+    <summary><span class="lv dasar">Dasar</span>Soal 2: Biaya pengiriman kerupuk getas</summary>
+    <div>
+      <p>UMKM kerupuk getas di Sungailiat memakai <code>f(x) = 2x + 1</code> untuk biaya kirim (ribuan rupiah), dengan x berat paket (kg). (a) Hitung biaya untuk x = 3 kg. (b) Tentukan domain, kodomain, dan range jika A = {1,2,3} dan B = {2,3,4,5,6,7,8}.</p>
+      <ol>
+        <li>Substitusi x = 3 ke rumus: f(3) = 2(3) + 1 = 6 + 1 = 7, yaitu Rp7.000.</li>
+        <li>Domain adalah himpunan asal, A = {1,2,3}. Kodomain adalah himpunan tujuan, B = {2,3,4,5,6,7,8}.</li>
+        <li>Range diperoleh dengan menghitung f untuk tiap anggota domain: f(1) = 3, f(2) = 5, f(3) = 7. Jadi range = {3,5,7}.</li>
+        <li>Diagramnya: <div data-diag='{"A":["1","2","3"],"B":["2","3","4","5","6","7","8"],"R":[["1","3"],["2","5"],["3","7"]]}'></div></li>
+      </ol>
+      <div class="ans">Jawaban: biaya 3 kg adalah Rp7.000; domain = {1,2,3}; kodomain = {2,3,4,5,6,7,8}; range = {3,5,7}.</div>
+    </div>
+  </details>
+
+  <details class="glass">
+    <summary><span class="lv menengah">Menengah</span>Soal 3: Relasi ekuivalensi modul basis data</summary>
+    <div>
+      <p>Pada A = {M1, M2, M3} (modul basis data), (Mi, Mj) ∈ R berarti Mi punya ukuran struktur kolom yang sama dengan Mj. Diketahui <code>R = {(M1,M1),(M2,M2),(M3,M3),(M1,M2),(M2,M1),(M2,M3),(M3,M2),(M1,M3),(M3,M1)}</code>. Ujilah apakah R relasi ekuivalensi.</p>
+      <ol>
+        <li>Relasi ekuivalensi harus refleksif, simetris, dan transitif sekaligus, jadi ketiganya diuji satu per satu.</li>
+        <li>Refleksif: (M1,M1), (M2,M2), (M3,M3) semuanya ada di R. Hasil: ya.</li>
+        <li>Simetris: tiap pasangan punya kebalikannya, yaitu (M1,M2) dengan (M2,M1), (M2,M3) dengan (M3,M2), dan (M1,M3) dengan (M3,M1). Hasil: ya.</li>
+        <li>Transitif: contoh (M1,M2) dan (M2,M3) mengharuskan (M1,M3), yang ada di R. Karena R memuat semua pasangan dari ketiga elemen, semua kombinasi lain juga terpenuhi. Hasil: ya.</li>
+      </ol>
+      <div class="ans">Jawaban: R refleksif, simetris, dan transitif, maka R relasi ekuivalensi (ketiga modul membentuk satu kelas yang sama).</div>
+    </div>
+  </details>
+
+  <details class="glass">
+    <summary><span class="lv menengah">Menengah</span>Soal 4: Pemetaan kode HTTP pada API</summary>
+    <div>
+      <p>API backend memetakan kode permintaan A = {200, 404, 500} ke status B = {OK, Not Found, Server Error, Unauthorized} dengan <code>f = {(200,OK),(404,Not Found),(500,Server Error)}</code>. (a) Tentukan domain, kodomain, dan range. (b) Apakah f surjektif?</p>
+      <ol>
+        <li>Domain = {200, 404, 500}. Kodomain = {OK, Not Found, Server Error, Unauthorized}. Range hanya elemen kodomain yang terpasang: {OK, Not Found, Server Error}.
+          <div data-diag='{"A":["200","404","500"],"B":["OK","Not Found","Server Error","Unauthorized"],"R":[["200","OK"],["404","Not Found"],["500","Server Error"]]}'></div></li>
+        <li>Fungsi surjektif mensyaratkan seluruh kodomain punya pasangan, atau range sama dengan kodomain.</li>
+        <li>Unauthorized tidak dipasangkan dengan kode mana pun (kotak putus-putus), jadi range ≠ kodomain.</li>
+      </ol>
+      <div class="ans">Jawaban: range = {OK, Not Found, Server Error}. f bukan fungsi surjektif karena Unauthorized tidak terpasangkan.</div>
+    </div>
+  </details>
+
+  <details class="glass">
+    <summary><span class="lv tantangan">Tantangan</span>Soal 5: NIK warga Pangkalpinang</summary>
+    <div>
+      <p>Sistem kependudukan memetakan warga A = {W1, W2, W3} ke NIK B = {N101, N102, N103, N104} dengan f(W1) = N101, f(W2) = N102, f(W3) = N103. Analisis apakah f injektif dan apakah f bijektif.</p>
+      <ol>
+        <li>Injektif: W1→N101, W2→N102, W3→N103, semua hasil berbeda, sehingga tidak ada dua warga yang berbagi NIK. Hasil: injektif.
+          <div data-diag='{"A":["W1","W2","W3"],"B":["N101","N102","N103","N104"],"R":[["W1","N101"],["W2","N102"],["W3","N103"]]}'></div></li>
+        <li>Bijektif mensyaratkan injektif dan surjektif sekaligus, jadi surjektifnya diperiksa.</li>
+        <li>N104 tidak punya pasangan, sehingga f tidak surjektif. Karena itu f tidak bijektif.</li>
+      </ol>
+      <div class="ans">Jawaban: f injektif, tetapi tidak bijektif karena N104 tidak terpasangkan.</div>
+    </div>
+  </details>
+
+  <details class="glass">
+    <summary><span class="lv tantangan">Tantangan</span>Soal 6: Dependensi paket Node.js (poset)</summary>
+    <div>
+      <p>Pada A = {P1, P2, P3} (paket NPM), (Pi, Pj) ∈ R berarti "Pi harus diinstal sebelum atau bersamaan dengan Pj". Diketahui <code>R = {(P1,P1),(P2,P2),(P3,P3),(P1,P2),(P2,P3),(P1,P3)}</code>. Buktikan R relasi orde parsial.</p>
+      <ol>
+        <li>Orde parsial harus refleksif, antisimetris, dan transitif.</li>
+        <li>Refleksif: (P1,P1), (P2,P2), (P3,P3) ada di R. Hasil: ya.</li>
+        <li>Antisimetris: (P1,P2) ada tetapi (P2,P1) tidak; (P2,P3) ada tetapi (P3,P2) tidak; (P1,P3) ada tetapi (P3,P1) tidak. Tidak ada dua elemen berbeda yang saling berelasi, jadi ya.</li>
+        <li>Transitif: (P1,P2) dan (P2,P3) mengharuskan (P1,P3), yang ada di R. Kombinasi lain melibatkan pasangan (a,a) sehingga otomatis terpenuhi. Hasil: ya.</li>
+      </ol>
+      <div class="ans">Jawaban: ketiga sifat terpenuhi, maka R relasi orde parsial (poset). Urutan instal yang sah: P1, P2, P3.</div>
+    </div>
+  </details>
+
+  <details class="glass">
+    <summary><span class="lv tantangan">Tantangan</span>Soal 7 (tambahan): Biaya pesanan mi Bangka, fungsi komposisi</summary>
+    <div>
+      <p>Toko online menjual mi Bangka Rp15.000 per porsi dengan ongkir tetap Rp5.000. Misal x jumlah porsi, <code>f(x) = 15000x</code> harga makanan, dan <code>g(y) = y + 5000</code> total setelah ongkir. (a) Tentukan <code>(g ∘ f)(x)</code>. (b) Hitung untuk x = 4. (c) Berapa porsi jika total Rp95.000? (d) Mengapa <code>(f ∘ g)</code> tidak masuk akal?</p>
+      <ol>
+        <li>(g ∘ f)(x) = g(f(x)) = g(15000x) = 15000x + 5000. f dikerjakan dulu karena harga harus dihitung sebelum ditambah ongkir.</li>
+        <li>x = 4: f(4) = 60.000, lalu g(60.000) = 65.000. Dicek dengan rumus: 15000(4) + 5000 = 65.000, hasilnya sama.</li>
+        <li>Total 95.000: 15000x + 5000 = 95.000, maka 15000x = 90.000, sehingga x = 6.</li>
+        <li>(f ∘ g)(x) = f(x + 5000) = 15000x + 75.000.000. Input f seharusnya jumlah porsi, tetapi g menghasilkan rupiah, sehingga maknanya salah. Komposisi tidak komutatif dan domain tiap fungsi harus cocok.</li>
+      </ol>
+      <div class="ans">Jawaban: (g ∘ f)(x) = 15000x + 5000; x = 4 menghasilkan Rp65.000; total Rp95.000 berarti 6 porsi; (f ∘ g) tidak bermakna karena satuan input tidak cocok.</div>
+    </div>
+  </details>
+</section>
+
+<!-- ================= STUDI KASUS ================= -->
+<section id="kasus">
+  <h2>Studi Kasus Pemodelan</h2>
+  <p class="sub">Dua kasus dunia RPL yang dimodelkan dengan konsep relasi dan fungsi.</p>
+  <div class="grid">
+    <article class="glass case">
+      <h3>Kasus 1: Akses kontrol database (RBAC)</h3>
+      <dl>
+        <dt>Situasi</dt><dd>Sebuah sistem manajemen konten kampus punya pengguna Gatian, Marsya, Sidiq dan peran Admin, Editor, Viewer. Gatian memegang Admin dan Editor, Marsya memegang Editor, Sidiq memegang Viewer. Saat login, sistem harus memutuskan satu peran aktif per akun agar keputusan akses tidak ambigu.</dd>
+        <dt>Model</dt><dd>Dua pemodelan. Pertama, relasi <code>R ⊆ Pengguna × Peran</code>, yaitu tabel penghubung <code>user_roles</code> di basis data (satu pasangan = satu baris). Kedua, fungsi <code>a : Pengguna → Peran</code> yang memberi peran aktif (peran tertinggi).</dd>
+        <dt>Penyelesaian</dt><dd>R = {(Gatian,Admin),(Gatian,Editor),(Marsya,Editor),(Sidiq,Viewer)}. R bukan fungsi karena Gatian punya dua pasangan. Peran aktif: a(Gatian) = Admin, a(Marsya) = Editor, a(Sidiq) = Viewer. Tiap pengguna tepat satu peran, jadi a fungsi. Semua hasilnya berbeda (injektif) dan ketiga peran terpakai (surjektif), maka a bijektif.</dd>
+        <dt>Interpretasi</dt><dd>Relasi cocok untuk menyimpan semua hak yang dimiliki pengguna, sedangkan fungsi menjamin tiap login diproses dengan satu peran. Sifat bijektif di sini hanya kebetulan data contoh, bukan syarat RBAC.</dd>
+        <dt>Verifikasi</dt><dd>Hitung baris: R memuat 4 pasangan, sesuai 4 baris tabel user_roles. Untuk a, setiap pengguna muncul tepat sekali (3 pengguna, 3 pasangan) dan setiap peran muncul tepat sekali (3 peran), sesuai definisi bijektif.</dd>
+      </dl>
+    </article>
+
+    <article class="glass case">
+      <h3>Kasus 2: Urutan pengerjaan proyek website</h3>
+      <dl>
+        <dt>Situasi</dt><dd>Tim mengerjakan website dengan lima tugas: Rancang (R), HTML (H), CSS (C), JavaScript (J), Uji (U). Tugas tertentu hanya boleh mulai setelah tugas lain selesai.</dd>
+        <dt>Model</dt><dd>Relasi "harus selesai sebelum atau sama dengan" pada {R,H,C,J,U}, dengan aturan dasar R→H, R→C, H→J, C→J, J→U. Dengan tambahan pasangan refleksif dan pasangan transitif, relasi ini berupa orde parsial.</dd>
+        <dt>Penyelesaian</dt><dd>Pasangan transitif yang harus ada: R→J, R→U, H→U, C→U. Urutan pengerjaan yang sah: R, lalu H dan C (boleh urutan apa saja), lalu J, lalu U. Jadi ada 2 urutan: R-H-C-J-U dan R-C-H-J-U.</dd>
+        <dt>Interpretasi</dt><dd>H dan C tidak sebanding (tidak ada yang harus mendahului), jadi dua anggota bisa mengerjakannya bersamaan dan menghemat waktu.</dd>
+        <dt>Verifikasi</dt><dd>Antisimetris: tidak ada siklus, sebab tidak ada tugas yang menunggu dirinya sendiri lewat rantai. Transitif: tiap rantai (misal R→H→J) punya pasangan langsung (R→J). Kedua urutan di atas diuji: tidak ada tugas yang dimulai sebelum prasyaratnya selesai.</dd>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<!-- ================= LAB ================= -->
+<section id="lab">
+  <h2>Lab Visual</h2>
+  <p class="sub">Dua alat interaktif untuk mencoba konsep secara langsung.</p>
+  <div class="grid">
+    <article class="glass">
+      <h3>Pembuat diagram panah</h3>
+      <p class="note">Klik sel untuk menambah atau menghapus pasangan (baris = A, kolom = B). Sistem menentukan jenis relasinya.</p>
+      <div class="cells" id="fgrid"></div>
+      <div id="fdraw"></div>
+      <p class="m" id="fpairs"></p>
+      <div class="res" id="fres"></div>
+      <button type="button" id="freset">Kosongkan</button>
+    </article>
+    <article class="glass">
+      <h3>Pemeriksa sifat relasi</h3>
+      <p class="note">Relasi pada S = {1,2,3,4}. Klik sel (a,b) untuk menyatakan aRb.</p>
+      <div class="cells" id="mgrid"></div>
+      <div class="res" id="mres"></div>
+      <button type="button" id="mex1">Contoh ekuivalensi</button>
+      <button type="button" id="mex2">Contoh orde parsial (≤)</button>
+      <button type="button" id="mreset">Kosongkan</button>
+    </article>
+  </div>
+</section>
+
+<!-- ================= VIDEO ================= -->
+<section id="video">
+  <h2>Video Pembelajaran</h2>
+  <p class="sub">Ringkasan relasi dan fungsi buatan kelompok.</p>
+  <div class="glass">
+    <div class="video"><iframe id="yt" title="Video pembelajaran Relasi dan Fungsi" allowfullscreen loading="lazy"></iframe></div>
+    <p class="note" style="margin-top:.8rem">Tidak tampil? <a id="ytlink" href="#" target="_blank" rel="noopener">Buka di YouTube</a></p>
+  </div>
+</section>
+
+<!-- ================= KUIS ================= -->
+<section id="kuis">
+  <h2>Kuis Interaktif</h2>
+  <p class="sub">Lima soal, skor muncul setelah selesai.</p>
+  <form class="glass" id="quiz"></form>
+</section>
+
+<!-- ================= SUMBER ================= -->
+<section id="sumber">
+  <h2>Catatan Penggunaan AI dan Sumber</h2>
+  <div class="grid">
+    <article class="glass">
+      <h3>Penggunaan AI</h3>
+      <ul>
+        <li>AI (Claude) dipakai untuk membuat kerangka kode website (HTML, CSS, JavaScript), draf soal, dan draf studi kasus.</li>
+        <li>Yang kami periksa dan ubah sendiri: kebenaran definisi dan jawaban tiap soal terhadap PPT dan buku rujukan, konteks soal, serta isi studi kasus. <b>(Sesuaikan bagian ini dengan yang benar-benar kalian lakukan.)</b></li>
+        <li>Seluruh gambar adalah diagram buatan sendiri (SVG), tanpa gambar dari luar.</li>
+      </ul>
+    </article>
+    <article class="glass">
+      <h3>Daftar sumber</h3>
+      <ul>
+        <li>PPT "Matematika Diskrit: Fungsi dan Relasi", Kelompok 6.</li>
+        <li>Rosen, K. H. <i>Discrete Mathematics and Its Applications</i>.</li>
+        <li>Munir, R. <i>Matematika Diskrit</i>, Informatika Bandung.</li>
+        <li>Petunjuk Proyek Matematika Diskrit MTD106.</li>
+        <li><b>(Tambahkan buku, artikel, atau video lain yang kalian pakai.)</b></li>
+      </ul>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer>Kelompok 6 · Gatian Merdika, Marsya Saskia Zaruska, Muhammad Sidiq<br>MTD106 Matematika Diskrit, Teknologi Rekayasa Perangkat Lunak</footer>
+<script src="script.js"></script>
+</body>
+</html>
